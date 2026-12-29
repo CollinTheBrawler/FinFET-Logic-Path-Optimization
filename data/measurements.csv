@@ -1,0 +1,3 @@
+case,nand3_p_fins,nand3_n_fins,nor2_p_fins,nor2_n_fins,tphl_ps,waveform
+A,15,44,68,34,24.022,docs/figures/case-a.png
+B,14,42,68,32,24.306,docs/figures/case-b.png
